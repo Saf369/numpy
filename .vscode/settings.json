@@ -1,0 +1,11 @@
+{
+    "python.defaultInterpreterPath": "c:\\Projects\\Numpy\\venv\\Scripts\\python.exe",
+    "editor.inlineSuggest.suppressSuggestions": false,
+    "editor.inlineSuggest.enabled": true,
+    "editor.quickSuggestions": {
+        "other": "on",
+        "comments": "off",
+        "strings": "off"
+    },
+    "python.languageServer": "Pylance"
+}
